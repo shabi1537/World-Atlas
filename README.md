@@ -1,8 +1,17 @@
-# React + Vite
+# 🌍 World Atlas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive world map application built with **React** and **Vite**. This project serves as a comprehensive geographical reference, allowing users to explore country details, view maps, and learn about various regions across the globe.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Interactive World Map**: Navigate through countries and continents with ease.
+- **Detailed Country Information**: Access key facts such as population, area, capital, and more.
+- **Responsive Design**: Optimized for both desktop and mobile devices.
+- **Fast Development Setup**: Powered by Vite for rapid build times and hot module replacement.
+
+## 🛠️ Technologies Used
+
+- **Frontend**: React, Vite
+- **Styling**: Tailwind CSS
+- **Data Source**: REST Countries API
+
